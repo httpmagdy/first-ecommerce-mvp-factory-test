@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northstar Goods | Product Detail</title>
+    <meta
+      name="description"
+      content="View a product detail in the Northstar Goods catalog."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="detail-topbar">
+        <a class="back-link" href="./index.html">Back to catalog</a>
+      </header>
+
+      <main class="page page--detail">
+        <section id="detail-state" class="state-card" aria-live="polite">
+          <div class="state-card__spinner" aria-hidden="true"></div>
+          <div>
+            <h3>Loading product</h3>
+            <p>Pulling image and price details from the catalog API.</p>
+          </div>
+        </section>
+
+        <article id="detail-view" class="product-detail" hidden>
+          <div class="product-detail__gallery">
+            <div class="product-detail__hero-frame">
+              <img
+                id="detail-hero-image"
+                class="product-detail__hero-image"
+                alt=""
+              />
+            </div>
+            <div
+              id="detail-thumbnails"
+              class="product-detail__thumbnails"
+              aria-label="Product images"
+            ></div>
+          </div>
+
+          <div class="product-detail__content">
+            <p id="detail-category" class="product-detail__category"></p>
+            <h1 id="detail-title"></h1>
+            <p id="detail-description" class="product-detail__description"></p>
+            <div class="product-detail__price-row">
+              <div>
+                <p class="product-detail__price-label">Price</p>
+                <p id="detail-price" class="product-detail__price"></p>
+              </div>
+              <span id="detail-stock" class="pill"></span>
+            </div>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <script type="module" src="./src/detail.js"></script>
+  </body>
+</html>
