@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northstar Goods | Catalog</title>
+    <meta
+      name="description"
+      content="Browse the Northstar Goods customer catalog."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="hero hero--catalog">
+        <div class="hero__eyebrow">Public catalog</div>
+        <div class="hero__content">
+          <div>
+            <h1>Customer-ready products without the marketplace clutter.</h1>
+            <p>
+              A responsive editorial catalog backed by a public products API.
+            </p>
+          </div>
+          <div class="hero__badge">
+            <span>Live API</span>
+            <strong id="catalog-summary">Loading products</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="page page--catalog">
+        <section class="section-head">
+          <div>
+            <p class="section-head__label">Selected collection</p>
+            <h2>Discover what ships next.</h2>
+          </div>
+          <p class="section-head__copy">
+            The layout adapts from stacked mobile cards to a denser desktop grid
+            while keeping loading, empty, and error feedback explicit.
+          </p>
+        </section>
+
+        <section id="catalog-state" class="state-card" aria-live="polite">
+          <div class="state-card__spinner" aria-hidden="true"></div>
+          <div>
+            <h3>Loading catalog</h3>
+            <p>Fetching the latest product collection.</p>
+          </div>
+        </section>
+
+        <section
+          id="catalog-grid"
+          class="catalog-grid"
+          aria-label="Product catalog"
+          hidden
+        ></section>
+      </main>
+    </div>
+
+    <script type="module" src="./src/catalog.js"></script>
+  </body>
+</html>
